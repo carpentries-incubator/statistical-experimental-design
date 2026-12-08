@@ -256,32 +256,32 @@ random_allocation
 
 ``` output
    mouse_ID random_number treatment
-1         A            28      chow
-2         B            41  high fat
-3         C            46      chow
-4         D            43  high fat
-5         E            14      chow
-6         F            84      chow
-7         G            70      chow
-8         H            89  high fat
-9         I            66      chow
-10        J            68      chow
-11        K             2      chow
+1         A            98      chow
+2         B            61  high fat
+3         C            51  high fat
+4         D            87  high fat
+5         E             4      chow
+6         F            41  high fat
+7         G            19  high fat
+8         H            79  high fat
+9         I            82      chow
+10        J            60      chow
+11        K            97  high fat
 12        L            75  high fat
-13        M            22      chow
-14        N            12      chow
-15        O            32      chow
-16        P            78      chow
-17        Q            95  high fat
-18        R            59  high fat
-19        S            73  high fat
-20        T            69  high fat
-21        U            74      chow
-22        V            48      chow
-23        W            39  high fat
-24        X            34      chow
-25        Y            47  high fat
-26        Z            30      chow
+13        M            94      chow
+14        N            23  high fat
+15        O            18      chow
+16        P            45  high fat
+17        Q            27  high fat
+18        R            95  high fat
+19        S            33  high fat
+20        T            21  high fat
+21        U            40      chow
+22        V            83  high fat
+23        W            96      chow
+24        X            88      chow
+25        Y            63  high fat
+26        Z            62      chow
 ```
 
 This might produce unequal numbers between treatment and control groups. It
@@ -297,7 +297,7 @@ table(random_allocation$treatment)
 ``` output
 
     chow high fat 
-      16       10 
+      10       16 
 ```
 
 To randomly assign samples to groups with equal numbers, you can do the
@@ -320,32 +320,32 @@ equal_allocation
 
 ``` output
    mouse_ID random_number treatment
-1         K             2      chow
-2         N            12      chow
-3         E            14      chow
-4         M            22      chow
-5         A            28      chow
-6         Z            30      chow
-7         O            32      chow
-8         X            34      chow
-9         W            39      chow
-10        B            41      chow
-11        D            43      chow
-12        C            46      chow
-13        Y            47      chow
-14        V            48  high fat
-15        R            59  high fat
-16        I            66  high fat
-17        J            68  high fat
-18        T            69  high fat
-19        G            70  high fat
-20        S            73  high fat
-21        U            74  high fat
-22        L            75  high fat
-23        P            78  high fat
-24        F            84  high fat
-25        H            89  high fat
-26        Q            95  high fat
+1         E             4      chow
+2         O            18      chow
+3         G            19      chow
+4         T            21      chow
+5         N            23      chow
+6         Q            27      chow
+7         S            33      chow
+8         U            40      chow
+9         F            41      chow
+10        P            45      chow
+11        C            51      chow
+12        J            60      chow
+13        B            61      chow
+14        Z            62  high fat
+15        Y            63  high fat
+16        L            75  high fat
+17        H            79  high fat
+18        I            82  high fat
+19        V            83  high fat
+20        D            87  high fat
+21        X            88  high fat
+22        M            94  high fat
+23        R            95  high fat
+24        W            96  high fat
+25        K            97  high fat
+26        A            98  high fat
 ```
 
 You can write out this treatment plan to a comma-separated values (csv) file,
