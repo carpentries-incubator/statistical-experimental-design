@@ -256,32 +256,32 @@ random_allocation
 
 ``` output
    mouse_ID random_number treatment
-1         A            50      chow
-2         B            12      chow
-3         C            84      chow
-4         D            79  high fat
-5         E            74      chow
-6         F            82      chow
-7         G            20      chow
-8         H            94      chow
-9         I            16      chow
-10        J            52      chow
-11        K            70      chow
-12        L            77  high fat
-13        M            71  high fat
-14        N            89  high fat
-15        O            95  high fat
-16        P             2      chow
-17        Q            15  high fat
-18        R            36      chow
-19        S            68      chow
-20        T            45  high fat
-21        U            28      chow
-22        V            21  high fat
-23        W            37  high fat
+1         A            28      chow
+2         B            41  high fat
+3         C            46      chow
+4         D            43  high fat
+5         E            14      chow
+6         F            84      chow
+7         G            70      chow
+8         H            89  high fat
+9         I            66      chow
+10        J            68      chow
+11        K             2      chow
+12        L            75  high fat
+13        M            22      chow
+14        N            12      chow
+15        O            32      chow
+16        P            78      chow
+17        Q            95  high fat
+18        R            59  high fat
+19        S            73  high fat
+20        T            69  high fat
+21        U            74      chow
+22        V            48      chow
+23        W            39  high fat
 24        X            34      chow
-25        Y            33  high fat
-26        Z            78      chow
+25        Y            47  high fat
+26        Z            30      chow
 ```
 
 This might produce unequal numbers between treatment and control groups. It
@@ -320,32 +320,32 @@ equal_allocation
 
 ``` output
    mouse_ID random_number treatment
-1         P             2      chow
-2         B            12      chow
-3         Q            15      chow
-4         I            16      chow
-5         G            20      chow
-6         V            21      chow
-7         U            28      chow
-8         Y            33      chow
-9         X            34      chow
-10        R            36      chow
-11        W            37      chow
-12        T            45      chow
-13        A            50      chow
-14        J            52  high fat
-15        S            68  high fat
-16        K            70  high fat
-17        M            71  high fat
-18        E            74  high fat
-19        L            77  high fat
-20        Z            78  high fat
-21        D            79  high fat
-22        F            82  high fat
-23        C            84  high fat
-24        N            89  high fat
-25        H            94  high fat
-26        O            95  high fat
+1         K             2      chow
+2         N            12      chow
+3         E            14      chow
+4         M            22      chow
+5         A            28      chow
+6         Z            30      chow
+7         O            32      chow
+8         X            34      chow
+9         W            39      chow
+10        B            41      chow
+11        D            43      chow
+12        C            46      chow
+13        Y            47      chow
+14        V            48  high fat
+15        R            59  high fat
+16        I            66  high fat
+17        J            68  high fat
+18        T            69  high fat
+19        G            70  high fat
+20        S            73  high fat
+21        U            74  high fat
+22        L            75  high fat
+23        P            78  high fat
+24        F            84  high fat
+25        H            89  high fat
+26        Q            95  high fat
 ```
 
 You can write out this treatment plan to a comma-separated values (csv) file,
